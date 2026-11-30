@@ -4,6 +4,7 @@ compatibility_date = "2025-10-01"
 [assets]
 directory = "../public"
 not_found_handling = "404-page"
+html_handling = "drop-trailing-slash"
 
 routes = [
   { pattern = "sikhya.net/*", zone_name = "sikhya.net" },
