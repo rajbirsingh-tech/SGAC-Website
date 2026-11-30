@@ -1,0 +1,11 @@
+name = "academy"
+compatibility_date = "2025-10-01"
+
+[assets]
+directory = "../public"
+not_found_handling = "404-page"
+
+routes = [
+  { pattern = "sikhya.net/*", zone_name = "sikhya.net" },
+  { pattern = "www.sikhya.net/*", zone_name = "sikhya.net" },
+]
