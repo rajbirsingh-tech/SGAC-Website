@@ -1,0 +1,5 @@
+name = "cors"
+main = "src/index.js"
+compatibility_date = "2025-10-01"
+
+routes = [{ pattern = "api.sikhya.net/*", zone_name = "sikhya.net" }]

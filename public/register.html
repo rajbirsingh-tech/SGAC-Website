@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quick Registration — Sikhya Gurmat Academy of Canada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Shared icons -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.68 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.74.32 1.53.55 2.34.68A2 2 0 0 1 22 16.92z" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2" />
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="18" height="18" x="3" y="4" rx="2" />
+        <path d="M16 2v4M8 2v4M3 10h18" />
+      </symbol>
+      <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+      </symbol>
+      <symbol id="i-child" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="3.5" />
+        <path d="M6 20v-1a6 6 0 0 1 12 0v1" />
+      </symbol>
+      <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+        <path d="M4 16s.5-1 2-1 2.5 2 4 2 2-2 4-2 2.5 2 4 2 2-1 2-1" />
+        <path d="M2 21h20" />
+        <path d="M7 8v3M12 8v3M17 8v3" />
+        <path d="M7 4h.01M12 4h.01M17 4h.01" />
+      </symbol>
+      <symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </symbol>
+      <symbol id="i-drum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="8" rx="8" ry="3" />
+        <path d="M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8" />
+        <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+      </symbol>
+      <symbol id="i-lang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+      </symbol>
+      <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+        <path d="M3 3v5h5M12 7v5l4 2" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z" />
+      </symbol>
+      <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="16" height="20" x="4" y="2" rx="2" />
+        <path d="M8 6h8M8 10h2M12 10h2M16 10h0M8 14h2M12 14h2M16 14h0M8 18h2M12 18h2M16 18h0" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-medical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="18" height="18" x="3" y="3" rx="4" />
+        <path d="M12 8v8M8 12h8" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 6 9 17l-5-5" />
+      </symbol>
+    </svg>
+
+    <main class="page">
+      <div class="shell">
+        <header class="hero">
+          <a href="./index.html" aria-label="Sikhya home"><img src="./uploads/logo.png" alt="Sikhya logo" class="form-logo" /></a>
+          <p class="brand">Sikhya Gurmat Academy of Canada</p>
+          <h1 id="form-title">Quick Registration</h1>
+          <p class="lede">
+            Required fields are marked.
+          </p>
+        </header>
+
+        <div id="success" class="result result-success" hidden role="status">
+          <span class="result-icon" aria-hidden="true">
+            <svg class="icon"><use href="#i-check"></use></svg>
+          </span>
+          <h2 class="result-title">You’re all set</h2>
+          <p class="result-text">
+            Your response has been recorded. We’ll be in touch soon.
+          </p>
+          <button type="button" id="anotherBtn" class="btn-primary">
+            Submit another registration
+            <svg class="icon btn-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+
+        <div id="error" class="banner error" hidden role="alert">
+          <span class="banner-icon" aria-hidden="true">!</span>
+          <div>
+            <strong>Something went wrong</strong>
+            <p id="error-text">Please try again in a moment.</p>
+          </div>
+        </div>
+
+        <form id="form" novalidate>
+          <!-- Children -->
+          <section class="block" aria-labelledby="sec-family">
+            <div class="section-head">
+              <span class="section-icon" aria-hidden="true">
+                <svg class="icon"><use href="#i-child"></use></svg>
+              </span>
+              <div>
+                <h2 id="sec-family" class="section-title">Children</h2>
+                <p class="section-hint">Add details for each child joining the academy</p>
+              </div>
+            </div>
+
+            <div id="children-list" class="repeat-list">
+              <div class="repeat-item child-item" data-index="0">
+                <div class="field-grid">
+                  <label class="field">
+                    <span class="field-label">Child’s full name <em>*</em></span>
+                    <span class="input-wrap">
+                      <svg class="input-icon" aria-hidden="true"><use href="#i-child"></use></svg>
+                      <input
+                        type="text"
+                        class="child-name-input"
+                        autocomplete="off"
+                        required
+                        maxlength="500"
+                        placeholder="Full Name"
+                      />
+                    </span>
+                  </label>
+
+                  <label class="field">
+                    <span class="field-label">Date of birth <em>*</em></span>
+                    <span class="input-wrap">
+                      <svg class="input-icon" aria-hidden="true"><use href="#i-cake"></use></svg>
+                      <input type="date" class="child-dob-input" id="dob" required max="2076-01-01" />
+                    </span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="add-row">
+              <button type="button" id="addChildBtn" class="btn-add">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                Add another child
+              </button>
+            </div>
+          </section>
+
+          <div class="section-rule" aria-hidden="true"></div>
+
+          <!-- Parents / Guardians -->
+          <section class="block" aria-labelledby="sec-contact">
+            <div class="section-head">
+              <span class="section-icon tone-2" aria-hidden="true">
+                <svg class="icon"><use href="#i-users"></use></svg>
+              </span>
+              <div>
+                <h2 id="sec-contact" class="section-title">Parent / Guardian</h2>
+                <p class="section-hint">Primary contact information</p>
+              </div>
+            </div>
+
+            <div id="parents-list" class="repeat-list">
+              <div class="repeat-item parent-item" data-index="0">
+                <div class="field-grid">
+                  <label class="field">
+                    <span class="field-label">Parent / guardian name <em>*</em></span>
+                    <span class="input-wrap">
+                      <svg class="input-icon" aria-hidden="true"><use href="#i-users"></use></svg>
+                      <input
+                        type="text"
+                        class="parent-name-input"
+                        autocomplete="name"
+                        required
+                        maxlength="500"
+                        placeholder="Full Name"
+                      />
+                    </span>
+                  </label>
+
+                  <label class="field">
+                    <span class="field-label">Phone <em>*</em></span>
+                    <span class="input-wrap">
+                      <svg class="input-icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+                      <input
+                        type="tel"
+                        class="parent-phone-input"
+                        id="phone"
+                        autocomplete="tel"
+                        required
+                        maxlength="40"
+                        placeholder="416-555-1234"
+                        pattern="(\+\d{1,2}\s?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}"
+                        title="Enter valid phone number"
+                        inputmode="tel"
+                      />
+                    </span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="add-row">
+              <button type="button" id="addParentBtn" class="btn-add">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                Add another parent / guardian
+              </button>
+            </div>
+
+            <div class="field-grid" style="margin-top: 1.15rem;">
+              <label class="field field-span">
+                <span class="field-label">Email <em>*</em></span>
+                <span class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                  <input
+                    type="text"
+                    name="entry.742721541"
+                    id="email"
+                    autocomplete="email"
+                    required
+                    maxlength="200"
+                    placeholder="you@example.com"
+                    pattern="[^@]+@[^@]+\.[^@]+"
+                    title="Enter valid email address"
+                    inputmode="email"
+                    spellcheck="false"
+                  />
+                </span>
+              </label>
+            </div>
+          </section>
+
+          <div class="section-rule" aria-hidden="true"></div>
+
+          <!-- Courses -->
+          <section class="block" id="learn-group" aria-labelledby="sec-learn">
+            <div class="section-head">
+              <span class="section-icon tone-3" aria-hidden="true">
+                <svg class="icon"><use href="#i-book"></use></svg>
+              </span>
+              <div>
+                <h2 id="sec-learn" class="section-title">
+                  Courses you want to learn <em>*</em>
+                </h2>
+                <p class="section-hint">Select all that apply — tap to toggle</p>
+              </div>
+            </div>
+
+            <div class="info-note">
+              <span class="info-note-icon">ℹ</span>
+              <span><strong>Note:</strong> Punjabi class must be attended until students are able to read Gurbani.</span>
+            </div>
+
+            <div class="chips" role="group" aria-labelledby="sec-learn">
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Gurbani Kirtan" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-music"></use></svg>
+                  Gurbani Kirtan
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Gurbani Path" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-book"></use></svg>
+                  Gurbani Path
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Tabla" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-drum"></use></svg>
+                  Tabla
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Punjabi" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-lang"></use></svg>
+                  Punjabi
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Sikh History / Gurmat" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-history"></use></svg>
+                  Sikh History / Gurmat
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Tanti Saaz" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+                  Tanti Saaz
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="Math (if available)" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-calc"></use></svg>
+                  Math
+                </span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="entry.1102492945" value="French (if available)" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-lang"></use></svg>
+                  French
+                </span>
+              </label>
+              <label class="chip chip-other">
+                <input type="checkbox" id="learn-other-toggle" value="__other_option__" />
+                <span>
+                  <svg class="chip-icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  Other
+                </span>
+              </label>
+            </div>
+
+            <div class="other-panel" id="learn-other-wrap" hidden>
+              <label class="field">
+                <span class="field-label">Tell us more</span>
+                <span class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+                  <input
+                    type="text"
+                    id="learn-other-text"
+                    name="entry.1102492945.other_option_response"
+                    maxlength="500"
+                    autocomplete="off"
+                    placeholder="Subject or interest"
+                  />
+                </span>
+              </label>
+            </div>
+          </section>
+
+          <div class="section-rule" aria-hidden="true"></div>
+
+          <!-- Notes & Medical Condition -->
+          <section class="block" aria-labelledby="sec-notes">
+            <div class="section-head">
+              <span class="section-icon tone-5" aria-hidden="true">
+                <svg class="icon"><use href="#i-message"></use></svg>
+              </span>
+              <div>
+                <h2 id="sec-notes" class="section-title">Additional details</h2>
+                <p class="section-hint">Medical information and optional notes</p>
+              </div>
+            </div>
+
+            <div class="field-grid" style="grid-template-columns: 1fr; gap: 1.15rem;">
+              <label class="field">
+                <span class="field-label">Any medical condition? (Nut allergy, other food allergy, etc.)</span>
+                <span class="input-wrap">
+                  <svg class="input-icon" aria-hidden="true"><use href="#i-medical"></use></svg>
+                  <input
+                    type="text"
+                    id="medical"
+                    name="entry.800582228"
+                    maxlength="500"
+                    autocomplete="off"
+                    placeholder="e.g. Nut allergy, other food allergies, asthma (or leave blank)"
+                  />
+                </span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Additional comments</span>
+                <textarea
+                  id="comments"
+                  name="entry.1191681511"
+                  rows="3"
+                  maxlength="5000"
+                  placeholder="Questions, notes, or preferences…"
+                ></textarea>
+              </label>
+            </div>
+          </section>
+
+          <label class="hp" aria-hidden="true">
+            Company
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+          </label>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn" class="btn-primary">
+              Submit Registration
+              <svg class="icon btn-icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <p class="fineprint">Required fields marked with <em>*</em></p>
+          </div>
+        </form>
+
+        <footer class="reg-footer">
+          <div class="reg-footer-title">Connect with us</div>
+          <div class="reg-footer-social">
+            <a
+              href="https://www.instagram.com/sikhyacanada?utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reg-social-link"
+              aria-label="Instagram"
+              title="Follow us on Instagram"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/sikhyacanada"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reg-social-link"
+              aria-label="Facebook"
+              title="Follow us on Facebook"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@sikhya.gurmat.academy?_r=1&_t=ZS-98spGxbSXfI"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reg-social-link"
+              aria-label="TikTok"
+              title="Follow us on TikTok"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+              </svg>
+            </a>
+            <a
+              href="https://youtube.com/@sikhyacanada?si=Vy8HxL4e3t3qL4Qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reg-social-link"
+              aria-label="YouTube"
+              title="Subscribe on YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+          <div class="reg-footer-ik">ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
